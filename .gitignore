@@ -33,6 +33,10 @@ migrate_working_dir/
 /build/
 **/build/
 /coverage/
+/test/
+/linux/
+/macos/
+/windows/
 
 # Symbolication related
 app.*.symbols
